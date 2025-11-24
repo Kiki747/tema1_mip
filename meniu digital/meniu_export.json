@@ -1,0 +1,94 @@
+[
+  {
+    "gramaj": 450,
+    "vegetarian": true,
+    "tags": [
+      "pizza"
+    ],
+    "nume": "Pizza Margherita",
+    "pret": 45.0,
+    "categorie": "FEL_PRINCIPAL"
+  },
+  {
+    "gramaj": 400,
+    "vegetarian": false,
+    "tags": [],
+    "nume": "Paste Carbonara",
+    "pret": 52.5,
+    "categorie": "FEL_PRINCIPAL"
+  },
+  {
+    "gramaj": 300,
+    "vegetarian": false,
+    "tags": [
+      "salata",
+      "pui"
+    ],
+    "nume": "Salata Caesar",
+    "pret": 38.0,
+    "categorie": "APERITIV"
+  },
+  {
+    "gramaj": 150,
+    "vegetarian": true,
+    "tags": [
+      "desert",
+      "cafea"
+    ],
+    "nume": "Tiramisu",
+    "pret": 25.0,
+    "categorie": "DESERT"
+  },
+  {
+    "gramaj": 120,
+    "vegetarian": true,
+    "tags": [
+      "ciocolata",
+      "desert",
+      "fructe",
+      "vanilie"
+    ],
+    "nume": "Inghetata Asortata",
+    "pret": 20.0,
+    "categorie": "DESERT"
+  },
+  {
+    "gramaj": 130,
+    "vegetarian": true,
+    "tags": [
+      "desert",
+      "ciocolata"
+    ],
+    "nume": "Amandina",
+    "pret": 22.0,
+    "categorie": "DESERT"
+  },
+  {
+    "volumMl": 400,
+    "alcoolic": false,
+    "nume": "Limonada",
+    "pret": 15.0,
+    "categorie": "BAUTURI_RACORITOARE"
+  },
+  {
+    "volumMl": 500,
+    "alcoolic": false,
+    "nume": "Apa Plata",
+    "pret": 8.0,
+    "categorie": "BAUTURI_RACORITOARE"
+  },
+  {
+    "volumMl": 500,
+    "alcoolic": true,
+    "nume": "Bere Artizanala",
+    "pret": 18.0,
+    "categorie": "BAUTURI_ALCOOLICE"
+  },
+  {
+    "volumMl": 150,
+    "alcoolic": true,
+    "nume": "Vin Rose Pahar",
+    "pret": 22.0,
+    "categorie": "BAUTURI_ALCOOLICE"
+  }
+]
